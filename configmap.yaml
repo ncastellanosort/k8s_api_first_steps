@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: api-go-config
+data:
+  MESSAGE: "hello from configmap!"
+  APP_ENTORNO: "development"
